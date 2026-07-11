@@ -22,7 +22,7 @@
 ## 👨‍💻 Who I Am
 
 ```typescript
-const tausifAnsari = {
+const md tausifAnsari = {
   title: "Final-Year CSE (IoT) Student | Cyber Security & Ethical Hacking",
   location: "India 🇮🇳",
   education: "B.Tech Computer Science Engineering (IoT), KCC Institute of Technology and Management (AKTU), 2023–2027",
@@ -51,7 +51,6 @@ const tausifAnsari = {
   status: "Actively interning & building hands-on security projects",
   openTo: "Entry-Level Cyber Security / SOC / Penetration Testing Roles",
 } as const;
-
 ## 🚀 Featured Projects
 
 ### 🔐 Password Manager — Encrypted Credential Vault
