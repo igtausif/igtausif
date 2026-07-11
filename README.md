@@ -21,7 +21,7 @@
 
 ## 👨‍💻 Who I Am
 
-typescript
+```typescript
 const tausifAnsari = {
   title: "Final-Year CSE (IoT) Student | Cyber Security & Ethical Hacking",
   location: "India 🇮🇳",
@@ -51,9 +51,6 @@ const tausifAnsari = {
   status: "Actively interning & building hands-on security projects",
   openTo: "Entry-Level Cyber Security / SOC / Penetration Testing Roles",
 } as const;
-
-
-<br/>
 
 ## 🚀 Featured Projects
 
